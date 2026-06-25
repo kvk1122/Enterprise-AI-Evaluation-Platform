@@ -1,0 +1,9 @@
+.venv/
+venv/
+
+.env
+backend/.env
+
+*.db
+__pycache__/
+.vscode/
